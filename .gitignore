@@ -1,0 +1,7 @@
+doc/pdf/
+.vscode/
+__pycache__/
+test_results/
+venv/
+runs/
+tmp
